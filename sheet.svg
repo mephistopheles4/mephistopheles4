@@ -1,94 +1,161 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 528" width="888" height="528" role="img" aria-label="Drawing sheet MEPH-0004: Humans as architects of intent">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 560" width="888" height="560" role="img" aria-label="Drawing sheet MEPH-0004: Humans as architects of intent">
   <style>
-    @font-face{font-family:'Chivo Mono';font-weight:400;font-style:normal;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Chivo Mono';font-weight:600;font-style:normal;src:url(data:font/woff2;base64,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) format('woff2')}
-    :root{--paper:#f7f8f5;--ground:#f1f2ee;--surface:#fdfdfb;--ink:#14171c;--ink70:rgb(20 23 28/.7);--ink30:rgb(20 23 28/.3);--minor:rgb(20 23 28/.045);--major:rgb(20 23 28/.12);--cross:rgb(20 23 28/.26);--structure:#1b5788;--deep:#0d2636;--deep-ink:#d8e8ee;--failure:#c42d14}
+    @font-face{font-family:'Chivo Mono';font-weight:400;font-style:normal;src:url(data:font/woff2;base64,d09GMgABAAAAAA00AA8AAAAAF9wAAAzZAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbIBwqBmA/U1RBVEgAgTQRCAqlbJ1GATYCJAOBBguBBgAEIAVyByAbJxJRlHFWGMSXBbaxZOwPSckRlZS6xRXXGuuG3hfld7PgmH86ilJP44F37H93e7r3xSw0a5rMSZxuSZNYoiSqDo2U8AkFonbqDui0Jsm234tKZWNtsqEauAiKFDr7YRyIHvWw/L65nNkkhfnZV+FQmJMVknTgGGQJ125sgRQAOtHrf13/4AlYItCAAAoCD9f0zia2HTDarnZEfm7Cf40YqBJjkv/f/X51D7Ek3iyJlUjLpO1u37aP2UP3MNv7iEgj/1DxkFSrJg6NkCjNQiMSGiEkrTyGqyUX5UsJyvioeALaNc1RRQCCollpnhxA6S4t41oQtt1tCShRhfI/AUDcIj7ixui3emZOhjpFzenVmCY8BEXEl8R2ALvo/uE6eIMSIJKU9BUPcrgf8sFBYJggrf2/mOpjwvMAAoQSM4Dp7vOmpXz9CJo3HgwOzdSk/wcjCWQIq+g3Hx0DQnjIiN8AGhNWFmVAoMA6QdVFQIMQr8yzGBARHkpGA2dk5uLTqd+wqeaYZwdM/I/ANDG52sE2bgE9Bo2aPvFal8yZLAfLqtLsgsE77bCSCQiGplFc15joGIcfVQqVBgWbz80LAMeg9h2g8RrAIjB/sEVsthDhjVecXMQQUWnKGDBP0mTc4obgatMmUk0hC+hUKllJLYcVl9HraugUbg06yVBSWbKoZLKEWkXnPtI2UhR0ak0xQt0Mra6gV5U1IJp6plJOTRWtiqapbeEgvluuPDjoeiihIEXJxwRN8HTCOWDtFXo9kQk8T2EkQtIKEUywSYR3pUikYq+VSGQj51E0y7lhbUZsPX0F2uGZiVmXEQby4GngHazRHbfJQ1YnQpMOfNJUZYfkgsq2dc9kM7Oxg7CmHcMkOXpw0kfBgSuOoDrDExvigkSuLaQz5GxActeRRAElZawWmJcigfxM2NpNNqpybu12SHI6tyh7aowsWrxXlSgnTBAc98O5L2vVqtTSi9cl1NbpNWa3/7fdHUQTzEYhSw6HVNFnAXUJrMJj5q/QFprhIcCbqhmn7EpAhayRJTRZUsA1gA4JF1wYIMML9ASCpI00Vuw1dHa+05ziNYygGKPMPErJ7SQraeSylBBxPOGBODCD3O4E7vmsqa0ptJ5xvX2X2DYk+7/SD5qu5MCIK9BkHR4LExv1Tr11hr0k52Vky9IgczfvBWQP6lmdxYqo0OhgoDBJtkGomRgiz1INFOlGQG46cLNjMlNzMDzCt8ASNedDi3iw7042FqN0frUeyf+7Ngp5uePIvKZ+QqveKVyJ2DhIdCcfZLXMockKYET6Z3L5EK1h+2BAB6ZPnHWbth/SjrBWkQOVgTkEGXIUgM5c4a5bOJh48TxNOrPPCGsN5m0o0eGhZbZpArFx45s0joXPXjsmx3Ot2KK0Uk2X2LpaHXWET43gX0EW+3mTRtoPvVeBE5pzNHRKD41TqO+ZRVAGQFKQd1TFEOho3HgUIM3AsBKDQLLkeBo7b70LZD7nHxrk9UI7pEm+bXzvntROPbW3TvOMoYyEBMSNG7evEfYiUOEK7WuJF1+WEIwZZr8oOV9CxxTPA9t52E6hQ3lu/pbla3yMIE2M23jN9UCBUi+SkryvsUO27v2L4LW3/hXjz2OckZxZ/GiolWgyzn27Tv70Ckxc7YNJs8/3comaxynbeQN84PPpxikKJGZhy+vQ9wh6KAazjaiLRn5w/4RNoQwKmRWFwgjYycl1ykq8/WWmuVYlVGieyhWocolBpZhCgf5ft6S/buzD7b6oB4/us1GYe2rShQUiv0zFss88UTx5aeuBfZU8npRh+xPXjOYjLZOXRKNvRk9bKGfzit9S13CayrS63NxZqUyKN8vlzrR6Ww09NNmgn9vVb2+KObh6tPe52qDhTkNt6LleNOVu7+1t188ZN4fAn7/X9zT77IKx0Ow2wZjP3tOqX5lYrAgwxNHA3T5xLIAqFkM6H6QlfBeFceF7YVoK0nkTNWm8VhWvkgGatF2tDu9BnFnOzXSlynSj08DNOQr1Dl4nKhO7UF46/LjX5Qyhp1ngd3E2tlV8JTDxzJXJDX0yHfjzAPsP9uD6QdUfKhg9uY98X2w5AsIPfnbrrKmf4t9Pn3tc2jltHwzl4RRGS4MxP5BrRHob71ufUxcVVNkeVZEa/Hno4gvsMPJ97/rhG282O+XfxAeY8T2cWclMktOni4HdFkeXP3eDKPUKPrccZSwPmWP57T2TadMqdVpD1qg70mrtidaZ6xmmyyjjshRdD7sekoYYxgW/hlkGd+vkiJu3McqcbvEkmMwZ8mvahv0ZW8ZTse2WxyeLVusv79Ao8+wllU+zhtYLtSmRMoxZbJnOIv2HtV6hM3mi4bEjSxe8rjfaVapVmjUgSupctUcuCOoQCtJXRC4WzPDUyuWuqh4BZ4+7IVGdqHcLRG7M4ohO4Toc41xrzEnrKWOGrLUi/s8+JmuVuy5ZqYfEWwWdmdkC+CN9NV1RHQbMNDpn7tjlwctOV5vFOjU6Lw9cHmOWj8K3aXvJTe7B99bB6I11uTggB9BxCMgxJJ7/71NDPyDBH4D8c2jCOfeZ34lP/T464Xp/cO7GOtKqOvjj/0/zjFUW5C3LyCfr/wfOwrgqlfyWPaqamYLPJoUTPq/R6n0InaOTU3DNs3xqpnUSkUS0Tw3m+weCkdKyf2m1FNvJjuqWXKWMnrDREbf0zSaHsDVVqFjN438O0aSKCuaWeKMXCqWxNrbK3mGRTg3QY6rZXZaoB3NFOvCwK4JhnkgY7/BEAE2yGMtoRzN4HY5mjPYoU0E1Z5WajL1T8c8YR+sPxRxhb9TAHvtG0eHQZnNyExAT1qXWTu2iJDWzMga9KsAOUwsXomRvOixs9WDuSFKXcEcxzB2LY0l3FEQpMmRRzghUh/TTRs1+Vy+mzZudg+XhQBS32k22nEnXXpCd0COl3K8e5opWtViZsHOP1eVScZ+lZe9vYF2fo2bZRIGR5LA5Mn8lM6rUOW8Sp9/D9BfS+ViLqL6+oWWbJ+I12iIx/4RtHyfV3OTi7mOnmhrTS5dgl6Syi5j2Q5n0I0hdFaqfiHMlqghPEjYlCmbLfjVz6hdsM9R82hFq/L8xeDII4avCl1/Xzj717bWy+a+cioQXAPH5zlDjxcbgRBA0xfDUBz0MpuNwhYOH4S7b8tTUgK5Rj05NTg3gjQJ0KqRKNHlH4jxVoi+bCReUXtym4SSarUIxiJJ/2IbN9Je3YTOGrb7AsA2bEQDVjfsSbY62Wsf1fhzPP3Lo/Lo1Sva2RwQ6vFOrntZFS2DTM7he5ecEvl38E+YKJ3AT6lnKRF9gec14whOGDZuWhS4h/lq/WBGItLsoxKZkdWNwLRM91sEwfBE8GwR2snQztXYpiVqcIgu9UqfpK1bt8/bqL+2UKFMnUmps3ahN34lmRKSSmjQbGUNneivnfrzaS01wOmUarWsAhbsmdQ6HOiseCz3JfMX86uehz8nMPXEBo9sXXOSjQ5l00tuVjfSbrOs0rN6vOVjh1bJ36WTVm7aTw1Vs57Har65cgt+O/zf62J2kx+7sPfkfzLzzXzw9HYlNz7dNR5LTI1P/6w8tQlKL4NVd1e5i/2t1ZU1/rMSxX0bvn1d8z7zeA1+2y7MODNBkHcQNg85fnMbBIdxWYe/HcUagYXDwC10S5l2R8Oh8yWUe74iJT+eZjkLidNvn20zEcFl7w8uc/i1xME6aJe1wcsWvUqcMd7js/I/aeCW0onzxbYjDMDCid1FcBbU2a1Yz21Z53xrPzX+yYbgdGpNnRGFI6ypyrrDJaY8bTcL+P7gpX5AzYedyFSe4FrfJ0FWux2P9EivN0ifGY3r+rt+/K4o4407cmBqVu2D0gzMmEoekGUkft/tm9xleQV5QZeR+709nRyqQS0ZBJB1NbwBJ8o3i+oI9z2daPxVJPmc4eEK2/Vc+z8mTJihN81ZmFfQTT3qahbZunXbAZTP0jxjh64XLF8J3D9HWN9pYqrumzxI3JQ7DV/oFyxdA2ZsWVUe8hdUB697P/puFwuVbLz/Xav/36DAw/pPX+GewO9cNR3/qu6OPNHMFFC9CEeo2didPVsD6gKbjDaQ8vCB+O+s5jS5NcYI0H/Lo5kvEk/A1QLhNhIeltPbL+we/cXyUSL0xfqsmX2r8tYRE+gKAH9MrkgD8wiRqgOKMnaT5AOoiCPyIIDdeU0D/wWN8cQShWYlmB6cSaQDCMVpVDDGKYP5M8bBY0dDSi8Ohi42elUpKXl6Yn0aKVReBEIUAGbDMLMFIiscC/IPv4Wv4GsqtBwzLv3AMCNgUQNKD1FERWXrNpjC3OmlGnYxMRgDtOuciIo3sPXp1CrQsiuk3aJYxPaZL6zds0JCZfJWjZ8Ysc5+YKcahZjKSkrGS4gUCAAA=) format('woff2')}@font-face{font-family:'Chivo Mono';font-weight:600;font-style:normal;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:'Archivo Black';font-weight:400;font-style:normal;src:url(data:font/woff2;base64,d09GMgABAAAAAAQAAA4AAAAAB1QAAAOvAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiQbgS4cKgZgAHwRCAqGeIUdATYCJANECyQABCAFBgcgG2AFCI7DOBb8Y6YyEYKAaDNnhcDvHpB8hdRfVCCqL2JyFRdCjVRUrgH+w10OnE53Hz7cyosssUC3UedcmmbnYuSBRZt3bMc6FzzBvU3JinKyYZg42ZOvMNcIwAEABJoaCEAYCiDcG+rRBpmVU9SL0KThs6YQQgP8IksTR8+YQgBUCY3MCPh9Ohrw04RO9CCPEnoxAoEficKHweIQRKG97zneg4LeRQLp/UAivfgNVwu/I3QPqFoP0WYqVRoqeAJ8KnchdGIDGuHpW+y4kpvENnwgN8h+QGF1FkNoI7qBtEbJktxqQOCqd2HfEqLUor+a4g3aik5eSaZKd7EWCpAA6rUoxGc044DrSUWRQi2a04p2ZJNPCWX0or8X7GiMPIrDovdJ1b3X4z3aQz3Yfd1FUOMEwvOEodI4Uge4DvgDRC6M02Rk0IFE0I4UfgM61Zib/AHH0ekmZALGCUV0uI/pZYYGB4+wOPlHPM6yXlyX33rLOL5gP7vxohDLLxgjKegfcczyKrPhLVgWtxsTwi57y2yoEssT9g+5wvkMDNLbgjFDwzgE13uGwspI47NYYbX1WR0WyxOJiOlnBpjd8TgYX7C/HRjU4THvx6OV1ZHMOB2DGeCjwCPexmrjMyJM0Kgxtrfta0d9E+eUwlvnWWJ5lflm76vMiquJ26y0GIxwRCLR1/YVlsjNw37i4sd/XxX3fP7v3bm/anKv9mnSprjV0hm19IpbtnRoVzGwecfX3Be+tfuufyVirq++bt/8c8p9Iq9cf44mD96+b8ub3Xpkd8nsUVkYLejRKxaNxbq9tPnS7iPuXXe6dE3ev9qv3/gmbpMik79xd7fdG/PJv1p5es7Q6JHo+MWnB3Cj7xdf0k3+88s/o0Uvt11n/58tUob5YwG95PXLS1/TgUDUP6zFny+6ncZu0mM2NXfpUKu4ZD98vFZFJdhir47s0nFMNBjtOBavEz1dnXRXnGo1sG7d2wK16tQdSNwjycfuMZffkjb11P8rP9WPzU/OKb5/cMU9ly/36vETcupE2zVNSweOHDStdu0alw6if2lc0o6da8sPTDsgntn6Tc+5e3oPGLZz2OZHNpfubl88Pnnb5Kdo8OQR7wgABCDE+rG/924zNNztt4BffQnwylMlcwG+6Ni8HX7vVzVLPgT4kQAIyN/BysVPQM1Kg3Oa/B5EMSiDWcECsLlQIN8gVGxKrKaXcummGZYJsRFl8MuDNA6TiCimIQJIox4KIHG5FNdevLu1QQ==) format('woff2')}
+    :root{--paper:#f7f8f5;--ground:#f1f2ee;--surface:#fdfdfb;--paper-tech:#eaf0f6;--ink:#14171c;--ink70:rgb(20 23 28/.7);--ink30:rgb(20 23 28/.3);--ink12:rgb(20 23 28/.12);--grid:rgb(20 23 28/.18);--shadow:rgb(20 23 28/.08);--structure:#1b5788;--deep:#0d2636;--deep-ink:#d8e8ee;--deep-line:#9fc0d6;--failure:#c42d14}
     text{font-family:'Chivo Mono',ui-monospace,monospace;fill:var(--ink)}
-    .lbl{font-size:8px;font-weight:600;letter-spacing:1.5px;fill:var(--ink70)}
-    .val{font-size:12px;letter-spacing:.5px}
-    .zone{font-size:9px;font-weight:600;fill:var(--ink70);text-anchor:middle}
-    .node{fill:var(--surface);stroke:var(--ink);stroke-width:1.5}
-    .nt{font-size:11px;font-weight:600;letter-spacing:1px;text-anchor:middle}
-    .ns{font-size:8px;letter-spacing:1px;text-anchor:middle;fill:var(--ink70)}
+    .disp{font-family:'Archivo Black','Archivo',system-ui,sans-serif;font-weight:400}
+    .zone{font-size:9.5px;font-weight:600;letter-spacing:1.2px;fill:var(--ink70);text-anchor:middle;dominant-baseline:central}
+    .kicker{font-size:8px;font-weight:600;letter-spacing:1.4px;fill:var(--structure)}
+    .lbl{font-size:8px;font-weight:600;letter-spacing:1.4px;fill:var(--ink70)}
+    .val{font-size:11.5px;letter-spacing:.3px}
+    .nt{font-size:10.5px;font-weight:600;letter-spacing:.9px;text-anchor:middle}
+    .ns{font-size:7.5px;letter-spacing:.8px;text-anchor:middle;fill:var(--ink70)}
     .flow{stroke:var(--structure);stroke-width:1.5;fill:none;marker-end:url(#arr)}
     .hair{stroke:var(--ink30);stroke-width:1;fill:none}
-    .cell{fill:none;stroke:var(--ink);stroke-width:1}
-    .note{font-size:9.5px;letter-spacing:.25px}
+    .note{font-size:9.5px;letter-spacing:.15px}
     .red{fill:var(--failure)}
   </style>
   <defs>
-    <!-- Vellum architectural grid on ISO 5457 7x4 divisions: 24px minor, 120px major + survey crosses -->
-    <pattern id="minor" x="24" y="24" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 .5H24M.5 0V24" stroke="var(--minor)" stroke-width="1"/></pattern>
-    <pattern id="major" x="24" y="24" width="120" height="120" patternUnits="userSpaceOnUse">
-      <path d="M0 .5H120M.5 0V120" stroke="var(--major)" stroke-width="1"/>
-      <path d="M55 60H65M60 55V65" stroke="var(--cross)" stroke-width="1"/>
+    <!-- Vellum survey-plate réseau crosses over cotton ground (0px radius, zero graph-paper mesh) -->
+    <pattern id="grid" x="30" y="30" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M21.5 26H30.5M26 21.5V30.5" fill="none" stroke="var(--grid)" stroke-width="1"/>
     </pattern>
-    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--structure)"/></marker>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1L10 5L0 9Z" fill="var(--structure)"/>
+    </marker>
   </defs>
 
-  <!-- sheet: 7 x 4 major divisions inside the cotton-vellum frame -->
-  <rect width="888" height="528" fill="var(--paper)"/>
-  <rect x="24" y="24" width="840" height="480" fill="var(--ground)"/>
-  <rect x="24" y="24" width="840" height="480" fill="url(#minor)"/>
-  <rect x="24" y="24" width="840" height="480" fill="url(#major)"/>
-  <rect x="8.5" y="8.5" width="871" height="511" class="hair"/>
-  <rect x="24" y="24" width="840" height="480" fill="none" stroke="var(--ink)" stroke-width="2"/>
+  <!-- Vellum cotton outer sheet + zone border (5 x 3) + inner ground field -->
+  <rect width="888" height="560" fill="var(--paper)"/>
+  <rect x="30" y="30" width="828" height="500" fill="var(--ground)"/>
+  <rect x="30" y="30" width="828" height="500" fill="url(#grid)"/>
 
-  <!-- zone markers, one per major division (ISO 5457: numbers across, letters down) -->
-  <path class="hair" d="M144 8V24M264 8V24M384 8V24M504 8V24M624 8V24M744 8V24M144 504V520M264 504V520M384 504V520M504 504V520M624 504V520M744 504V520M8 144H24M8 264H24M8 384H24M864 144H880M864 264H880M864 384H880"/>
+  <!-- Zone boundary ticks + labels (1-5 / A-C) -->
+  <path class="hair" d="M195.6 2V30M361.2 2V30M526.8 2V30M692.4 2V30M195.6 530V558M361.2 530V558M526.8 530V558M692.4 530V558M2 196.7H30M2 363.3H30M858 196.7H886M858 363.3H886"/>
   <g class="zone">
-    <text x="84" y="19">1</text><text x="204" y="19">2</text><text x="324" y="19">3</text><text x="444" y="19">4</text><text x="564" y="19">5</text><text x="684" y="19">6</text><text x="804" y="19">7</text>
-    <text x="84" y="516">1</text><text x="204" y="516">2</text><text x="324" y="516">3</text><text x="444" y="516">4</text><text x="564" y="516">5</text><text x="684" y="516">6</text><text x="804" y="516">7</text>
-    <text x="16" y="87">A</text><text x="16" y="207">B</text><text x="16" y="327">C</text><text x="16" y="447">D</text>
-    <text x="872" y="87">A</text><text x="872" y="207">B</text><text x="872" y="327">C</text><text x="872" y="447">D</text>
+    <text x="112.8" y="16">1</text><text x="278.4" y="16">2</text><text x="444" y="16">3</text><text x="609.6" y="16">4</text><text x="775.2" y="16">5</text>
+    <text x="112.8" y="544">1</text><text x="278.4" y="544">2</text><text x="444" y="544">3</text><text x="609.6" y="544">4</text><text x="775.2" y="544">5</text>
+    <text x="16" y="113.3">A</text><text x="16" y="280">B</text><text x="16" y="446.7">C</text>
+    <text x="872" y="113.3">A</text><text x="872" y="280">B</text><text x="872" y="446.7">C</text>
   </g>
+  <rect x="1" y="1" width="886" height="558" fill="none" stroke="var(--ink)" stroke-width="2"/>
+  <rect x="30" y="30" width="828" height="500" fill="none" stroke="var(--ink)" stroke-width="1.2"/>
 
-  <text x="48" y="54" class="lbl" style="fill:var(--structure)">GENERAL ARRANGEMENT · HOW A CHANGE REACHES MAIN</text>
+  <!-- Top title bar inside the drafting field (62px tall) -->
+  <rect x="30" y="30" width="828" height="62" fill="var(--paper)"/>
+  <rect x="630" y="30" width="228" height="62" fill="var(--deep)"/>
+  <line x1="216" y1="42" x2="216" y2="80" stroke="var(--ink)" stroke-width="1.5"/>
+  <line x1="630" y1="30" x2="630" y2="92" stroke="var(--ink)" stroke-width="1.5"/>
+  <line x1="30" y1="92" x2="858" y2="92" stroke="var(--ink)" stroke-width="1.5"/>
 
-  <!-- the flow: nodes 5 cells wide, 2 cells tall, 2-cell gutters -->
-  <rect x="48"  y="96" width="120" height="48" class="node"/><text x="108" y="118" class="nt">INTENT</text><text x="108" y="133" class="ns">HUMAN</text>
-  <rect x="216" y="96" width="120" height="48" class="node"/><text x="276" y="118" class="nt">AGENT</text><text x="276" y="133" class="ns">PER GRIMOIRE</text>
-  <rect x="384" y="96" width="120" height="48" class="node"/><text x="444" y="118" class="nt">PULL REQUEST</text><text x="444" y="133" class="ns">REVIEWED</text>
-  <rect x="552" y="96" width="120" height="48" class="node"/><text x="612" y="118" class="nt">GATES</text><text x="612" y="133" class="ns">REQUIRED CHECK</text>
-  <rect x="720" y="96" width="120" height="48" fill="var(--deep)" stroke="var(--ink)" stroke-width="2"/><text x="780" y="118" class="nt" style="fill:var(--deep-ink)">MAIN</text><text x="780" y="133" class="ns" style="fill:var(--deep-ink)">NO BYPASS</text>
-  <path d="M168 120H214" class="flow"/><path d="M336 120H382" class="flow"/><path d="M504 120H550" class="flow"/><path d="M672 120H718" class="flow"/>
+  <text x="48" y="69" class="disp" font-size="24" letter-spacing="1.2">MEPH-0004</text>
+  <text x="234" y="54" class="kicker">GENERAL ARRANGEMENT · HOW A CHANGE REACHES MAIN</text>
+  <text x="234" y="73" font-size="10.5" font-weight="600" letter-spacing=".4">HUMANS AS ARCHITECTS OF INTENT · SCHEDULE A</text>
+  <text x="648" y="54" font-size="9" font-weight="600" letter-spacing="1.3" style="fill:var(--deep-ink)">MONTRÉAL · SHEET 1 OF 1</text>
+  <text x="648" y="73" font-size="8.5" letter-spacing="1" style="fill:var(--deep-line)">ZERO BYPASS · CI GATES</text>
 
-  <!-- the forbidden path, in architectural redline -->
-  <path d="M276 144V216H780V148" fill="none" stroke="var(--failure)" stroke-width="1.5" stroke-dasharray="6 4"/>
-  <path d="M518 206L538 226M538 206L518 226" stroke="var(--failure)" stroke-width="2.5"/>
-  <text x="528" y="248" text-anchor="middle" class="red" font-size="9" font-weight="600" letter-spacing="1.5">DIRECT PUSH · FORBIDDEN · NOTE 2</text>
+  <!-- Flow cards (5 stages across x=54..834, 132px wide x 56px tall, 30px gutters) -->
+  <rect x="57"  y="127" width="132" height="56" fill="var(--shadow)"/>
+  <rect x="219" y="127" width="132" height="56" fill="var(--shadow)"/>
+  <rect x="381" y="127" width="132" height="56" fill="var(--shadow)"/>
+  <rect x="543" y="127" width="132" height="56" fill="var(--shadow)"/>
+  <rect x="705" y="127" width="132" height="56" fill="var(--shadow)"/>
 
-  <!-- balloons -->
+  <rect x="54"  y="124" width="132" height="56" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="120" y="138" class="kicker" text-anchor="middle">01</text>
+  <text x="120" y="155" class="nt">INTENT</text>
+  <text x="120" y="170" class="ns">HUMAN</text>
+
+  <rect x="216" y="124" width="132" height="56" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="282" y="138" class="kicker" text-anchor="middle">02</text>
+  <text x="282" y="155" class="nt">AGENT</text>
+  <text x="282" y="170" class="ns">PER GRIMOIRE</text>
+
+  <rect x="378" y="124" width="132" height="56" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="444" y="138" class="kicker" text-anchor="middle">03</text>
+  <text x="444" y="155" class="nt">PULL REQUEST</text>
+  <text x="444" y="170" class="ns">REVIEWED</text>
+
+  <rect x="540" y="124" width="132" height="56" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5"/>
+  <text x="606" y="138" class="kicker" text-anchor="middle">04</text>
+  <text x="606" y="155" class="nt">GATES</text>
+  <text x="606" y="170" class="ns">REQUIRED CHECK</text>
+
+  <rect x="702" y="124" width="132" height="56" fill="var(--deep)" stroke="var(--ink)" stroke-width="2"/>
+  <text x="768" y="138" font-size="8" font-weight="600" letter-spacing="1.4" text-anchor="middle" style="fill:var(--deep-line)">05</text>
+  <text x="768" y="155" class="nt" style="fill:var(--deep-ink)">MAIN</text>
+  <text x="768" y="170" class="ns" style="fill:var(--deep-line)">NO BYPASS</text>
+
+  <!-- Four individual cobalt flow arrows -->
+  <path d="M186 152H214" class="flow"/>
+  <path d="M348 152H376" class="flow"/>
+  <path d="M510 152H538" class="flow"/>
+  <path d="M672 152H700" class="flow"/>
+
+  <!-- Reference balloons -->
   <g font-size="10" font-weight="600" text-anchor="middle">
-    <path d="M84 144V182" class="hair"/><circle cx="84" cy="192" r="10" fill="var(--surface)" stroke="var(--structure)" stroke-width="1.5"/><text x="84" y="196">1</text>
-    <path d="M240 144V182" class="hair"/><circle cx="240" cy="192" r="10" fill="var(--surface)" stroke="var(--structure)" stroke-width="1.5"/><text x="240" y="196">4</text>
-    <path d="M588 144V182" class="hair"/><circle cx="588" cy="192" r="10" fill="var(--surface)" stroke="var(--structure)" stroke-width="1.5"/><text x="588" y="196">3</text>
+    <path d="M100 180V205" class="hair"/>
+    <circle cx="100" cy="216" r="11" fill="var(--surface)" stroke="var(--structure)" stroke-width="1.5"/>
+    <text x="100" y="220">1</text>
+
+    <path d="M258 180V205" class="hair"/>
+    <circle cx="258" cy="216" r="11" fill="var(--surface)" stroke="var(--structure)" stroke-width="1.5"/>
+    <text x="258" y="220">4</text>
+
+    <path d="M606 180V205" class="hair"/>
+    <circle cx="606" cy="216" r="11" fill="var(--surface)" stroke="var(--structure)" stroke-width="1.5"/>
+    <text x="606" y="220">3</text>
   </g>
 
-  <!-- notes, one per 24px row -->
-  <text x="48" y="312" class="lbl" style="fill:var(--structure)">NOTES</text>
-  <text x="48" y="336" class="note">1. ALL DIMENSIONS IN INTENT. HUMANS SET THEM.</text>
-  <text x="48" y="360" class="note">2. NO PATH TO MAIN EXCEPT THROUGH REVIEW.</text>
-  <text x="48" y="384" class="note">3. GATES: INSTALL · TEST · BUILD · EDITORIAL.</text>
-  <text x="48" y="408" class="note">4. SKILLS PER GRIMOIRE, CURRENT REVISION.</text>
-  <text x="48" y="432" class="note">5. ACTIONS PINNED TO SHA. TAGS MOVE.</text>
+  <!-- Forbidden direct-push redline + crisp framed label pill -->
+  <path d="M300 180V254H768V184" fill="none" stroke="var(--failure)" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="404" y="241" width="260" height="26" fill="var(--surface)" stroke="var(--failure)" stroke-width="1.5"/>
+  <path d="M417 249L427 259M427 249L417 259" stroke="var(--failure)" stroke-width="2"/>
+  <text x="438" y="258" class="red" font-size="9" font-weight="600" letter-spacing="1.2">DIRECT PUSH · FORBIDDEN · NOTE 2</text>
 
-  <!-- title block: 4 major divisions wide, 7 cells tall, bottom-right on the grid -->
-  <rect x="384" y="336" width="480" height="168" fill="var(--paper)"/>
-  <rect x="384" y="336" width="480" height="48" fill="var(--surface)"/>
-  <rect x="384" y="336" width="480" height="168" fill="none" stroke="var(--ink)" stroke-width="2"/>
-  <path class="cell" d="M384 384H864M384 432H864M744 336V504M504 384V432M624 384V432"/>
+  <!-- Bottom left: Specification Notes card (54..418, y=296..506) -->
+  <rect x="58" y="300" width="364" height="210" fill="var(--shadow)"/>
+  <rect x="54" y="296" width="364" height="210" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5"/>
+  <rect x="55" y="297" width="362" height="32" fill="var(--paper)"/>
+  <line x1="54" y1="329" x2="418" y2="329" stroke="var(--ink30)" stroke-width="1"/>
+  <text x="70" y="317" class="kicker">NOTES · SPECIFICATION</text>
+  <text x="402" y="317" class="lbl" text-anchor="end">5 CLAUSES</text>
 
-  <text x="392" y="350" class="lbl">TITLE</text><text x="392" y="372" class="val" font-weight="600">HUMANS AS ARCHITECTS OF INTENT</text>
-  <text x="752" y="350" class="lbl">LOCATION</text><text x="752" y="372" class="val">MONTRÉAL</text>
+  <text x="70" y="358" class="note">1. ALL DIMENSIONS IN INTENT. HUMANS SET THEM.</text>
+  <text x="70" y="390" class="note">2. NO PATH TO MAIN EXCEPT THROUGH REVIEW.</text>
+  <text x="70" y="422" class="note">3. GATES: INSTALL · TEST · BUILD · EDITORIAL.</text>
+  <text x="70" y="454" class="note">4. SKILLS PER GRIMOIRE, CURRENT REVISION.</text>
+  <text x="70" y="486" class="note">5. ACTIONS PINNED TO SHA. TAGS MOVE.</text>
 
-  <text x="392" y="398" class="lbl">DRAWN</text><text x="392" y="420" class="val">A. DIAB</text>
-  <text x="512" y="398" class="lbl">CHECKED</text><text x="512" y="420" class="val">CI · GATES</text>
-  <text x="632" y="398" class="lbl">DWG NO.</text><text x="632" y="420" class="val">MEPH-0004</text>
-  <text x="752" y="398" class="lbl">REV</text>
-  <path d="M752 424L762 406L772 424Z" fill="none" stroke="var(--failure)" stroke-width="1.5"/>
-  <text x="762" y="421" text-anchor="middle" font-size="8" font-weight="600" class="red">A</text>
+  <!-- Bottom right: Fanned Vellum architectural title block (438..834, y=296..506) -->
+  <rect x="438" y="296" width="396" height="210" fill="var(--paper)" stroke="var(--ink30)" stroke-width="1" transform="rotate(-1.1 636 401)"/>
+  <rect x="442" y="300" width="396" height="210" fill="var(--shadow)"/>
+  <rect x="438" y="296" width="396" height="210" fill="var(--surface)"/>
+  <rect x="439" y="297" width="394" height="58" fill="var(--paper-tech)"/>
+  <rect x="439" y="413" width="394" height="92" fill="var(--paper)"/>
+  <rect x="438" y="296" width="396" height="210" fill="none" stroke="var(--ink)" stroke-width="2"/>
 
-  <text x="392" y="446" class="lbl">DRAWING OF</text>
-  <text x="392" y="480" font-size="19" font-weight="600" letter-spacing="2">AYMAN DIAB · TECH LEAD</text>
-  <text x="752" y="446" class="lbl">SHEET</text><text x="752" y="480" class="val">1 OF 1</text>
+  <line x1="438" y1="355" x2="834" y2="355" stroke="var(--ink)" stroke-width="1"/>
+  <line x1="438" y1="413" x2="834" y2="413" stroke="var(--ink)" stroke-width="1"/>
+  <line x1="726" y1="296" x2="726" y2="506" stroke="var(--ink)" stroke-width="1"/>
+  <line x1="556" y1="355" x2="556" y2="413" stroke="var(--ink12)" stroke-width="1"/>
+
+  <text x="454" y="315" class="lbl">TITLE</text>
+  <text x="454" y="339" font-size="11.5" font-weight="600" letter-spacing=".4">HUMANS AS ARCHITECTS OF INTENT</text>
+  <text x="742" y="315" class="lbl">LOCATION</text>
+  <text x="742" y="339" class="val">MONTRÉAL</text>
+
+  <text x="454" y="373" class="lbl">DRAWN</text>
+  <text x="454" y="396" class="val">A. DIAB</text>
+  <text x="572" y="373" class="lbl">CHECKED</text>
+  <text x="572" y="396" class="val">CI · GATES</text>
+  <text x="742" y="373" class="lbl">REV</text>
+  <path d="M742 399L752 381L762 399Z" fill="none" stroke="var(--failure)" stroke-width="1.5"/>
+  <text x="752" y="396" text-anchor="middle" font-size="8" font-weight="600" class="red">A</text>
+
+  <text x="454" y="434" class="kicker">DRAWING OF</text>
+  <text x="454" y="468" class="disp" font-size="22" letter-spacing="1.2">AYMAN DIAB</text>
+  <text x="454" y="489" font-size="10" letter-spacing="1" style="fill:var(--ink70)">TECH LEAD · MONTRÉAL</text>
+  <text x="742" y="434" class="lbl">SHEET</text>
+  <text x="742" y="468" font-size="15" font-weight="600">1 OF 1</text>
 </svg>
